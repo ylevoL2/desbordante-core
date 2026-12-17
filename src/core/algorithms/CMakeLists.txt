@@ -10,6 +10,7 @@ set(SUBDIRS
     fsm
     gdd
     gfd
+    gtar
     ind
     md
     metric

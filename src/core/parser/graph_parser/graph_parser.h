@@ -7,6 +7,7 @@
 #include "core/algorithms/gdd/gdd_graph_description.h"
 #include "core/algorithms/gfd/gfd.h"
 #include "core/algorithms/gfd/graph_descriptor.h"
+#include "core/algorithms/gtar/graph_description.h"
 
 namespace parser::graph_parser {
 
@@ -32,5 +33,12 @@ model::gdd::graph_t ReadGraph(std::istream& stream);
 model::gdd::graph_t ReadGraph(std::filesystem::path const& path);
 
 }  // namespace gdd
+
+namespace gtar {
+
+algos::gtar::graph_t ReadGraph(std::istream& stream);
+algos::gtar::graph_t ReadGraph(std::filesystem::path const& path);
+
+}  // namespace gtar
 
 }  // namespace parser::graph_parser
